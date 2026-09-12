@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #E1E2EF;
+  --surface: #FFFFFF;
+  --ink: #02020A;
+  --accent: #05204A;
+}
+
+.dark {
+  --bg: #02020A;
+  --surface: #05204A;
+  --ink: #E1E2EF;
+  --accent: #B497D6;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
