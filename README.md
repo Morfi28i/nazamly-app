@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center"><img src=".github/readme/banner.jpg" alt="Nazamly App — The first Next.js prototype of Nazamli: one page per part of life, a sidebar and light and dark themes." width="100%"></p>
 
-## Getting Started
+<p align="center">
+  <a href="https://morfi28i.github.io/nazamly-app"><img src="https://img.shields.io/badge/Live-morfi28i.github.io/nazamly--app-7c5cff?style=for-the-badge" alt="Live: morfi28i.github.io/nazamly-app"></a>
+  <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js: 16">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React: 19">
+  <img src="https://img.shields.io/badge/Tailwind-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind: 4">
+  <a href="https://morfi28i.github.io/portfolio/"><img src="https://img.shields.io/badge/Designed_by-Morfi-111111?style=for-the-badge" alt="Designed by: Morfi"></a>
+</p>
 
-First, run the development server:
+## Overview
+
+The first prototype of **Nazamli**, built with Next.js. It sketches the idea of one place for every part of
+life, with a page each for work, university, courses, reading, Quran and podcasts. The full product grew out of it:
+see [Nazamli](https://nazamli.vercel.app).
+
+## Features
+
+- **A page per area of life**: work, university, courses, reading, Quran, podcasts.
+- **Sidebar navigation** and a dashboard home with a Pomodoro timer and points.
+- **Light and dark themes** with `next-themes`.
+- **Static export** (`output: "export"`) deployed to GitHub Pages by a GitHub Actions workflow.
+
+## Screenshots
+
+<table>
+  <tr><th>Desktop</th><th>Phone</th></tr>
+  <tr>
+    <td><img src=".github/readme/desktop.jpg" alt="Desktop view" width="620"></td>
+    <td><img src=".github/readme/mobile.jpg" alt="Phone view" width="220"></td>
+  </tr>
+</table>
+
+## Built with
+
+- Next.js 16 (App Router) + React 19 + TypeScript
+- Tailwind CSS 4
+- GitHub Actions → GitHub Pages
+
+## Run it locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Open http://localhost:3000.
+
+## Project structure
+
+```
+app/                  one folder per page (courses, podcasts, quran, reading, university, work)
+components/Sidebar.tsx
+components/ThemeProvider.tsx
+.github/workflows/    build and deploy to GitHub Pages
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## About the developer
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Morfi** is a motion designer and video editor (3 years) and a web developer (1 year) from Egypt,
+bringing an editor's sense of rhythm to the web: every Morfi site moves, with scroll reveals,
+micro-interactions and a hero that feels alive.
 
-## Learn More
+[Portfolio](https://morfi28i.github.io/portfolio/) · [Instagram](https://instagram.com/morfi.28i) · [YouTube](https://youtube.com/@Morfi.28) · [GitHub](https://github.com/Morfi28i)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center"><sub>Designed &amp; developed by <a href="https://morfi28i.github.io/portfolio/">Morfi</a></sub></p>
